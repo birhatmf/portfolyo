@@ -47,3 +47,7 @@ test
 prompt
 
 server.log
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
